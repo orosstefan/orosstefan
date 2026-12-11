@@ -3,7 +3,7 @@ I build AI products and agents.
 Mostly TypeScript on Cloudflare. Independent since 2023, building products of my own and for clients.
 Before that, full-stack engineer on product teams.
 
-#### Projects
+## Projects
 
 🤖 **[agent-orchestrator](https://github.com/orosstefan/agent-orchestrator)**\
 Runs coding agents on Cloudflare: sandboxed runs, checks, review, previews.
